@@ -8,8 +8,8 @@
 ### Entering an out of range choice
 ## Selecting unit to convert to
 ![image](https://user-images.githubusercontent.com/114736407/222878733-292a1264-34a0-455b-ad4f-e47e47988521.png)
-## Inputting Distance
-### Inputting distance with alphabets and special characters
+## Inputting distance with alphabets and special characters
+![image](https://user-images.githubusercontent.com/114736407/222907041-2495627f-a0ae-45f4-aadb-c05d10445c7b.png)
 ## Converted Distance
 ![image](https://user-images.githubusercontent.com/114736407/222878740-3e7270ed-0d29-4738-9090-248f3dc7de9b.png)
 # Evaluation
