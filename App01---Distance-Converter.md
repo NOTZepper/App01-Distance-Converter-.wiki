@@ -1,10 +1,8 @@
 # Overview
 # Features
-> dawdawd
-> fse
-> sfe
-> fs
-
+* Selecting a unit to convert from
+* Selecting a unit to convert to
+* Converting the provided distance between units
 # Design
 ![image](https://user-images.githubusercontent.com/114736407/222906142-76d49314-83dd-4f59-b01d-8c38d27ae2b0.png)
 # Testing 
