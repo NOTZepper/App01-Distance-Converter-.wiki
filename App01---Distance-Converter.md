@@ -2,10 +2,19 @@
 This is a console application that allows the user to convert distances between miles, feet, and meters. The user will be prompted to enter the unit they wish to convert from and the unit they wish to convert to. The program will then prompt the user to enter the distance in the original unit. Once the user has entered the distance, the program will convert it to the desired unit and display the result.
 
 The program can handle conversions between miles, feet, and meters. It will output an error message if the user tries to convert between unsupported units or enters an invalid distance. 
-# Features
-* Selecting a unit to convert from
-* Selecting a unit to convert to
-* Converting the provided distance between units
+# User Requirements
+* Output a heading with the name of the application and the name of the programmer.
+* Input any valid distance measured in miles
+* Convert that distance into feet
+* Output the equivalent distance in feet
+* Input a distance in feet and convert it to miles
+* Input a distance in miles and convert it to metres
+* Prompt the user to select which unit to convert from (Miles, Feet or Metres)
+* Prompt the user to select which unit to convert to (Miles, feet or Metres)
+* Convert the from distance entered into the to distance using the selected units.
+* Output the distance in the to distance units.
+* Output an error message when an invalid distance is entered
+* Output an error message when an invalid unit choice is entered
 # Design
 ![image](https://user-images.githubusercontent.com/114736407/222906142-76d49314-83dd-4f59-b01d-8c38d27ae2b0.png)
 # Testing 
