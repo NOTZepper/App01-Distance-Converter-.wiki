@@ -29,8 +29,8 @@ The program can handle conversions between miles, feet, and meters. It will outp
 ## Feet to Meters
 ![image](https://user-images.githubusercontent.com/114736407/223985516-09625af0-aeaa-400b-bced-9b23e1674f3b.png)
 ## Miles to Feet
-
-## Selecting unit to convert from - Miles to Meters
+![image](https://user-images.githubusercontent.com/114736407/223985792-63914360-98e7-46fd-97f0-f2d0321b5a84.png)
+## Miles to Meters
 ![image](https://user-images.githubusercontent.com/114736407/222878725-293cefb2-7827-4669-87e6-0bee85a1650b.png)
 ### Entering an out of range choice
 ![image](https://user-images.githubusercontent.com/114736407/222907333-0493095b-c2bf-44ca-a82d-cc735efc21f7.png)
